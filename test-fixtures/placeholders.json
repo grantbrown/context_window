@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "display": false,
+  "thresholds": [
+    {
+      "percent": 50,
+      "message": "tokens={tokens} window={contextWindow} remaining={remaining} percent={percent}"
+    }
+  ]
+}

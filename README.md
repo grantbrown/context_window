@@ -15,8 +15,21 @@ context_window/
 ├── index.ts       # Extension entry point
 ├── config.json    # Threshold and behavior configuration
 ├── package.json   # Pi package manifest
+├── test.mjs       # Smoke tests (run with `npm test`)
+├── CHANGELOG.md
+├── LICENSE
 └── README.md
 ```
+
+## Tests
+
+```bash
+npm test
+```
+
+The tests load the extension with a mock `ExtensionAPI` and exercise tool output,
+threshold lifecycle (fire, dedup, re-arm), and error handling. They reuse the
+jiti/typebox toolchain from pi's managed install, so pi must be installed.
 
 ## Install / load
 
