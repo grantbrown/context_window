@@ -1,0 +1,18 @@
+{
+  "enabled": true,
+  "display": false,
+  "thresholds": [
+    {
+      "percent": 70,
+      "message": "Context window is at {percent} ({tokens}/{contextWindow} tokens). Start wrapping up or plan to summarize/compact soon."
+    },
+    {
+      "percent": 85,
+      "message": "Context window is at {percent} ({tokens}/{contextWindow} tokens, {remaining} remaining). Avoid starting large new work; finish the current task, compact, or hand off."
+    },
+    {
+      "percent": 95,
+      "message": "Context window is nearly full at {percent} ({remaining} tokens remaining). Stop expanding the context and summarize, compact, or hand off immediately."
+    }
+  ]
+}
